@@ -36,7 +36,7 @@ class FrankenPhp implements HasteInterface
 	 */
 	protected const array PRELOAD = [
 		\mako\http\routing\Routes::class,
-		\mako\security\Signer::class,
+		\mako\security\signer\Signer::class,
 	];
 
 	/**
